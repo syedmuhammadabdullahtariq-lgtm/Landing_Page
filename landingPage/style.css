@@ -1,0 +1,426 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #FBF6F0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* .page {
+    width: 1272px;
+    margin: 0px auto;
+    background-color: #fbf6ef;
+} */
+
+/* ===== HERO ===== */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 700px;
+    /* margin-left: 5px;
+    top: 4px; */
+    overflow: hidden;
+    background-color: #FBF6F0;
+    color: #ffffff;
+    /* padding-bottom: 100px; */
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 661px;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 1261px;
+    height: 661px;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.9) 0px, rgba(0, 0, 0, 0.75) 500px, rgba(0, 0, 0, 0) 850px);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    position: relative;
+    width: 100%;
+    height: 90px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo h2 {
+    font-size: 36px;
+    line-height : 40px;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #E6C48C;
+}
+
+.nav-logo {
+    position: absolute;
+    top: 2px;
+    left: 12px;
+}
+
+.nav-logo img {
+    width: 83px;
+    height: 81px;
+}
+
+.nav-links {
+    position: absolute;
+    top: 23px;
+    left: 522px;
+    display: flex;
+    gap: 53px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 27px;
+}
+
+.nav-links a.active {
+    color: #efcf80;
+}
+
+.btn-nav {
+    position: absolute;
+    /* justify-content: flex-end; */
+    top: 15px;
+   right: 40px;
+    width: 150px;
+    height: 50px;
+    border-radius: 27px;
+    background-color: #ffbe6a;
+    color: #000000;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 53px;
+    text-align: center;
+    /* padding: 10px; */
+    /* padding-left: 14px; */
+}
+
+/* ===== HERO TEXT ===== */
+.hero-content {
+    position: absolute;
+    top: 126px;
+    left: 48px;
+    width: 720px;
+}
+
+.hero-content h3 {
+    font-size: 53px;
+    font-weight: 500;
+    line-height: 64px;
+}
+
+.hero-content h1 {
+    font-size: 88px;
+    font-weight: 800;
+    line-height: 92px;
+    margin-top: -10px;
+    white-space: nowrap;
+}
+
+.hero-content h1 span {
+    color: #ecb15f;
+}
+
+.tagline {
+    font-size: 35px;
+    font-style: italic;
+    line-height: 42px;
+    margin-top: 8px;
+}
+
+.description {
+    font-size: 21px;
+    line-height: 25px;
+    margin-top: 20px;
+}
+
+.btn-hero {
+    display: block;
+    width: 200px;
+    height: 70px;
+    margin-top: 31px;
+    /* padding-left: 30px; */
+    border-radius: 41px;
+    background-color: #eeb262;
+    color: #000000;
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 70px;
+    text-align: center;
+    /* justify-content: center; */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.highlights {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+.highlight {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 160px;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 26px;
+}
+
+.highlight img {
+    width: 50px;
+    height: 50px;
+}
+
+.item-1 {
+    top: 587px;
+    left: 50px;
+}
+
+.item-2 {
+    top: 582px;
+    left: 205px;
+}
+
+.item-3 {
+    top: 587px;
+    left: 385px;
+}
+
+/* ===== EXPERIENCE ===== */
+.experience {
+    padding: 49px 0px 0px 53px;
+    height: 330px;
+}
+
+.experience h2 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 58px;
+    color: #000000;
+}
+
+.experience p {
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 25px;
+    margin: 2px 0px 0px 5px;
+}
+
+.btn-explore {
+    display: block;
+    width: 214px;
+    height: 40px;
+    margin-top: 12px;
+    border: 2px solid #eec27e;
+    border-radius: 20px;
+    background-color: #fbefd6;
+    color: #000000;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 36px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== PRODUCT CARDS ===== */
+.products {
+    display: flex;
+    gap: 68px;
+    padding-left: 68px;
+    justify-content: center;
+    height: 463px;
+}
+
+.card {
+    width: 233px;
+    height: 376px;
+    padding: 17px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 1px 2px 6px rgba(0, 0, 0, 0.18);
+}
+
+.card img {
+    display: block;
+    width: 199px;
+    height: 190px;
+    object-fit: contain;
+}
+
+.card h4 {
+    margin-top: 17px;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #2bab8b;
+}
+
+.card p {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 16px;
+    color: #2bab8b;
+}
+
+.card button {
+    width: 200px;
+    height: 45px;
+    margin-top: 28px;
+    border: 1px solid #000000;
+    border-radius: 23px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    height: 142px;
+    background-color: #0c0c0c;
+    color: #ffffff;
+    padding-right: 20px;
+}
+
+.footer-top {
+    position: relative;
+    height: 96px;
+}
+
+.footer-logo {
+    position: absolute;
+    top: 14px;
+    left: 45px;
+}
+
+.footer-logo img {
+    width: 72px;
+    height: 76px;
+}
+
+.footer-links {
+    position: absolute;
+    top: 45px;
+    right: 670px;
+    display: flex;
+    /* justify-content: flex-end; */
+}
+
+.footer-links a {
+    color: #e4e4e4;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 27px;
+    padding: 0px 18px;
+    border-left: 1px solid #555555;
+}
+
+/* .footer-links a:first-child {
+    padding-left: 0px;
+    border-left: 0px;
+} */
+
+.footer-line {
+    width: 1800px;
+    height: 1px;
+    margin-left: 62px;
+    background-color: #777777;
+}
+
+.copyright {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 19px;
+    line-height: 23px;
+    color: #d0d0d0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.iconss{
+    font-size: 40px;
+    color: #efcf80;
+}
+
